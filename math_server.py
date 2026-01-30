@@ -18,3 +18,7 @@ def multiply(a: int, b: int) -> int:
 if __name__ == "__main__":
     # Initialize and run the server
     mcp.run(transport='stdio')
+
+def main():
+    """Entry point for the MCP server"""
+    mcp.run(transport='stdio')
